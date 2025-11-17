@@ -1,5 +1,13 @@
+import ContactForm from "@/app/_component/ContactForm";
+import { createContactAction } from "@/app/actions/contact";
+
 const NewContactPage = () => {
-  return <div>NewContactPage</div>;
+  return (
+    <div className="max-w-md mx-auto p-6 bg-white rounded-lg shadow-md">
+      <h1 className="text-2xl font-bold mb-6">Create New Contact</h1>
+      <ContactForm action={createContactAction} />
+    </div>
+  );
 };
 
 export default NewContactPage;

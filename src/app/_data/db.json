@@ -1,5 +1,30 @@
 {
-  "contacts": [],
+  "contacts": [
+    {
+      "id": "2",
+      "name": "Peter",
+      "email": "peter@gmail.com",
+      "userId": "1"
+    },
+    {
+      "name": "Patrick Benedict",
+      "email": "patrickb@testing.com",
+      "userId": "1",
+      "id": "8793"
+    },
+    {
+      "id": "c879",
+      "name": "james",
+      "email": "jamse123@testing.com",
+      "userId": "1"
+    },
+    {
+      "name": "crystelMae",
+      "email": "crystelMae@example.com",
+      "userId": "1",
+      "id": "6eb5"
+    }
+  ],
   "users": [
     {
       "id": "1",
